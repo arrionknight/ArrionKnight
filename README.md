@@ -2,9 +2,8 @@
 I make complex coding concepts easy to understand. I dabble in a little streaming here and there on [Twitch](https://www.twitch.tv/arrionknight).
 
 Couple of facts:
-* Fisrt person to make a switch in python.
-* 1x🌸 R6 Champ
-* I'm kinda like a comedian (some might say)
+* First person to make a switch in python.
+* Fortnite Pirate Token Recipient 
 * I am vegetarian
 * Currently building [Trap'n SQL](https://www.hood-coding.com/) (learn to trap and SQL)
 
