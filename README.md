@@ -3,9 +3,9 @@ I make complex coding concepts easy to understand. I dabble in a little streamin
 
 Couple of facts:
 * First person to make a switch in python.
-* Fortnite Pirate Token Recipient 
-* I am vegetarian
-* Currently building [Trap'n SQL](https://www.hood-coding.com/) (learn to trap and SQL)
+* Fortnite Pirate Token Recipient .
+* I am vegetarian.
+* Currently building [Trap'n SQL](https://www.hood-coding.com/) (learn to trap and SQL).
 
 <!--
 **arrionknight/ArrionKnight** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
